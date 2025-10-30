@@ -4,6 +4,10 @@ const connectToDatabase = require("./database/db");
 
 var imageRoutes = require("./routes/image-routes")
 
+
+
+
+
 var cors = require("cors")
 
 const app = express();
@@ -19,6 +23,10 @@ app.use(cors())
 // Routes
 
 app.use("/api/myimages",imageRoutes)
+
+
+
+
 
 
 // Server setup

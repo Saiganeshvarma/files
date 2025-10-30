@@ -9,6 +9,7 @@ var storage = multer.diskStorage({
   },
   filename : function(req,file,cb){
     cb(null, file.fieldname + "-" + Date.now() + path.extname(file.originalname))
+
   }
 
 })
@@ -16,4 +17,3 @@ var storage = multer.diskStorage({
 var upload = multer({storage})
 
 module.exports = upload
-
