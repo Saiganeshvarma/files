@@ -2,7 +2,10 @@ require("dotenv").config();
 const express = require("express");
 const connectToDatabase = require("./database/db");
 
+
 var imageRoutes = require("./routes/image-routes")
+
+
 
 
 
@@ -22,7 +25,9 @@ app.use(cors())
 
 // Routes
 
-app.use("/api/myimages",imageRoutes)
+app.use("/api/images",imageRoutes)
+
+
 
 
 
